@@ -48,5 +48,4 @@ Preencher com o que o notebook responder. Conferir cada citação no trecho orig
 - [ ] Slides: `materiais/slides.pdf`
 - [ ] Guia de estudos com quiz e glossário
 
-## Link do notebook
-(colar aqui)
+
